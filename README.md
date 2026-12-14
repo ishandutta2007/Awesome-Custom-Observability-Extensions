@@ -42,59 +42,17 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 ## SaaS/Hosted Platforms
 
-
-
-- **[Dynatrace Extension Framework (Extensions 2.0)](https://dynatrace.com)**  
-
-  Declarative YAML and Python SDK framework enabling enterprises to ingest custom Prometheus, SNMP, WMI, JMX, and REST telemetry into Dynatrace with unified topology mapping and Davis AI alerts.
-
-
-
-- **[Datadog Integrations & Custom Agent Checks](https://datadoghq.com)**  
-
-  Cloud observability ecosystem featuring 850+ turnkey integrations alongside a Python-based Agent Check SDK, DogStatsD, and OpenTelemetry Collector distributions.
-
-
-
-- **[Grafana Cloud & Grafana Plugin Catalog](https://grafana.com)**  
-
-  Hosted observability platform and marketplace offering hundreds of official and community data-source, panel, and application plugins built on the Grafana Plugin SDK.
-
-
-
-- **[New Relic Instant Observability (I/O)](https://newrelic.com)**  
-
-  Curated ecosystem of 750+ quickstarts, OpenTelemetry integrations, Flex custom HTTP/CLI scrapers, and pre-built alert/dashboard bundles.
-
-
-
-- **[Splunkbase](https://splunk.com)**  
-
-  Enterprise app and add-on marketplace providing thousands of technology add-ons (TAs), CIM field extractors, and custom modular inputs for Splunk Cloud and Enterprise.
-
-
-
-- **[Cribl Stream (Cribl Packs)](https://cribl.io)**  
-
-  Enterprise observability pipeline platform featuring reusable Cribl Packs for routing, reducing, enriching, and transforming telemetry across 70+ sources and destinations.
-
-
-
-- **[Honeycomb Integrations & Telemetry Pipelines](https://honeycomb.io)**  
-
-  High-cardinality observability platform offering OpenTelemetry distributions, Refinery tail-based sampling, and turnkey cloud service integrations.
-
-
-
-- **[Sumo Logic App Catalog](https://sumologic.com)**  
-
-  Cloud-native SIEM and observability marketplace delivering pre-packaged collectors, parsers, and security/operations dashboards across AWS, Azure, GCP, and Kubernetes.
-
-
-
-- **[Coralogix Extensions](https://coralogix.com)**  
-
-  Streaming observability platform offering one-click extension packages for OpenTelemetry, Fluent Bit, Prometheus, and cloud-native security telemetry.
+| Product | Description | Starting Price | Free Tier / Trial Limits | Company Size (Valuation / Revenue) |
+| :--- | :--- | :--- | :--- | :--- |
+| **[Datadog Integrations & Custom Agent Checks](https://datadoghq.com)** | Cloud observability ecosystem featuring 850+ turnkey integrations alongside a Python-based Agent Check SDK, DogStatsD, and OpenTelemetry Collector distributions. | $15/host/month (Infrastructure Pro, billed annually; $18/mo on-demand) | **Forever Free:** Up to 5 hosts, 1-day metric retention | ~$58B–$66B market cap (~$1.2B/qtr revenue) |
+| **[Splunkbase](https://splunk.com)** | Enterprise app and add-on marketplace providing thousands of technology add-ons (TAs), CIM field extractors, and custom modular inputs for Splunk Cloud and Enterprise. | ~$1,800/GB/day/year (Splunk Cloud Ingest Pricing list price) | **14-day Free Trial** (Splunk Cloud); **500 MB/day Forever Free** (Splunk Enterprise self-hosted) | $28B acquisition by Cisco ($3.65B–$4.0B ARR prior to acquisition) |
+| **[Dynatrace Extension Framework (Extensions 2.0)](https://dynatrace.com)** | Declarative YAML and Python SDK framework enabling enterprises to ingest custom Prometheus, SNMP, WMI, JMX, and REST telemetry into Dynatrace with unified topology mapping and Davis AI alerts. | $7/host/month ($0.01/host-hr Foundation & Discovery) | **15-day Free Trial** (no permanent free tier; up to 30 days on Azure Native) | ~$13B–$14.2B market cap ($2.02B annual revenue / $2.2B+ ARR) |
+| **[New Relic Instant Observability (I/O)](https://newrelic.com)** | Curated ecosystem of 750+ quickstarts, OpenTelemetry integrations, Flex custom HTTP/CLI scrapers, and pre-built alert/dashboard bundles. | $10/user/month (Standard Full Platform) or $49/user/month (Core); $0.40/GB data ingest | **Forever Free:** 100 GB/month data ingest, 1 Full Platform user, unlimited Basic users, 8-day retention | $6.5B acquisition valuation (private) |
+| **[Grafana Cloud & Grafana Plugin Catalog](https://grafana.com)** | Hosted observability platform and marketplace offering hundreds of official and community data-source, panel, and application plugins built on the Grafana Plugin SDK. | $19/month base platform fee (Pro tier) + usage | **Forever Free:** 10,000 active metric series, 50 GB logs/month, 14-day retention, up to 3 users | ~$6B valuation ($270M+ ARR) |
+| **[Cribl Stream (Cribl Packs)](https://cribl.io)** | Enterprise observability pipeline platform featuring reusable Cribl Packs for routing, reducing, enriching, and transforming telemetry across 70+ sources and destinations. | ~$0.27–$0.32/GB (Cribl Cloud via Cribl Credits, 1 credit = $1) | **Forever Free:** Up to 1 TB/day data processing, 1 worker group, up to 10 worker processes | $3.5B valuation ($200M+ ARR) |
+| **[Sumo Logic App Catalog](https://sumologic.com)** | Cloud-native SIEM and observability marketplace delivering pre-packaged collectors, parsers, and security/operations dashboards across AWS, Azure, GCP, and Kubernetes. | ~$2,988/year starting credit pack ($0.15/credit Essentials) | **Forever Free:** 500 MB–1 GB/day logs, 3,000 DPM metrics, 7-day retention, 3 users (or **30-day Trial:** 1 GB/day, 20 users) | $1.7B acquisition valuation (~$230M–$250M annual revenue) |
+| **[Coralogix Extensions](https://coralogix.com)** | Streaming observability platform offering one-click extension packages for OpenTelemetry, Fluent Bit, Prometheus, and cloud-native security telemetry. | $1.50/unit (usage-based units for logs, metrics, and traces) | **14-day Free Trial:** 8 units total quota, no credit card required | $1.6B valuation ($100M+ ARR) |
+| **[Honeycomb Integrations & Telemetry Pipelines](https://honeycomb.io)** | High-cardinality observability platform offering OpenTelemetry distributions, Refinery tail-based sampling, and turnkey cloud service integrations. | $150/month (Pro plan) | **Forever Free:** 20M events/month, 100M metric data points/month | $480M valuation (~$27M–$45M+ est. ARR) |
 
 
 
